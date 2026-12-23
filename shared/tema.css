@@ -1,0 +1,9 @@
+/* L'Essence: colores y letras. Cambiá acá y cambia toda la web */
+:root{
+  --paper:#F4F1EF; --paper2:#E5DDD9; --field:#FFFFFF;
+  --ink:#3A2826; --soft:#5D4A47; --muted:#6E5A56;
+  --line:#D5CAC5; --edge:#8A7771;
+  --accent:#6B4541; --accent2:#52332F; --on:#FFFFFF; --accent-t:#6B4541;
+  --disp:'Bodoni Moda',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --dw:400; --ds:1.02; --ds3:1.02; --ls:-.01em; --r:0px; --rb:0px;
+}
