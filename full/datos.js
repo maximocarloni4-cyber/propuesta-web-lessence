@@ -6,6 +6,23 @@ window.NEG={
  "tel": "03415007637",
  "pre": "servicio-",
  "unico": 1,
+ "mano": {
+  "act": [
+   [
+    "#wd",
+    "#tl"
+   ],
+   [
+    ".nota [data-sumar]",
+    ".pr"
+   ]
+  ],
+  "ped": [
+   ".lis",
+   "mi-dia.html",
+   "Armar mi día"
+  ]
+ },
  "sumado": "sumado a tu día",
  "items": [
   {
