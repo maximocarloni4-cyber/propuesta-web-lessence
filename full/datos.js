@@ -191,8 +191,8 @@ window.NEG={
      "3 horas"
     ],
     [
-     "Dura",
-     "3 a 4 meses"
+     "Efecto",
+     "De 3 a 4 meses"
     ]
    ],
    "suf": ""
