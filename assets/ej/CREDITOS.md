@@ -28,3 +28,4 @@ Son de Unsplash (licencia gratuita, https://unsplash.com/license). Se reemplazan
 - facial-0.webp: https://images.unsplash.com/photo-1570172619644-dfd03ed5d881
 - facial-2.webp: https://images.unsplash.com/photo-1616394584738-fc6e612e71b9
 - velas-2.webp: https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6
+- flores-0.webp: https://images.unsplash.com/photo-1530103862676-de8c9debad1d
